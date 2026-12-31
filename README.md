@@ -36,7 +36,7 @@ work email -> Power Automate -> ntfy -> Project Conch -> bulbs blink red
 ## 1. What you need
 
 - One or more **Govee bulbs** already working in the Govee Home app
-- A **Windows PC** for setup
+- A **Windows** or **Linux** PC for setup
 - A phone with the free **ntfy** app
 - A work email in **Outlook / Microsoft 365**
 - A **Raspberry Pi** on your home network (optional, so it runs when your PC is off)
