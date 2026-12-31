@@ -1,0 +1,15 @@
+# Change "pi" in the three places below if your Pi user has another name.
+[Unit]
+Description=Project Conch task alerts
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/project-conch
+ExecStart=/home/pi/project-conch/conch run
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
